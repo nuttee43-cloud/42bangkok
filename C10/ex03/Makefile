@@ -6,10 +6,9 @@
 #    By: nniphand <nniphand@student.42.fr>          +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/12/03 07:59:33 by nniphand          #+#    #+#              #
-#    Updated: 2026/12/03 07:59:34 by nniphand         ###   ########.fr        #
+#    Updated: 2026/12/03 18:17:23 by nniphand         ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
-
 
 NAME	= ft_hexdump
 CC		= cc

@@ -6,10 +6,9 @@
 /*   By: nniphand <nniphand@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 07:59:19 by nniphand          #+#    #+#             */
-/*   Updated: 2026/12/03 07:59:20 by nniphand         ###   ########.fr       */
+/*   Updated: 2026/12/03 18:17:12 by nniphand         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 
 #ifndef FT_HEXDUMP_H
 # define FT_HEXDUMP_H

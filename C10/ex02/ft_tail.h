@@ -6,10 +6,9 @@
 /*   By: nniphand <nniphand@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/03 07:58:42 by nniphand          #+#    #+#             */
-/*   Updated: 2026/12/03 07:58:43 by nniphand         ###   ########.fr       */
+/*   Updated: 2026/12/03 18:16:33 by nniphand         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
-
 
 #ifndef FT_TAIL_H
 # define FT_TAIL_H
